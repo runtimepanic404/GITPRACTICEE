@@ -17,5 +17,6 @@ class car:
         print(f"a={self.a}, b={self.b}, c={self.c}")
 c1=car(1,2,3)
 c2=car(4,5,6)
-c3=car(7,8,9)   
+c3=car(7,8,9) 
+c4=car(1,1,1)  
 print(car.student)
