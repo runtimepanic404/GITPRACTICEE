@@ -2,6 +2,7 @@ from car import car
 c1=car(1,2,3)
 c2=car(4,5,6)
 c3=car(7,8,9)
+car4=car(1,1,1)
 c2.ex1()
 c2.add()
 c2.ex2()
