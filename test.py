@@ -1,1 +1,1 @@
-bad style
+fixed formatting issue
